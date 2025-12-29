@@ -1,0 +1,27 @@
+<h2>Create Account</h2>
+
+<form action="/auth/signup" method="POST">
+  <input name="username" required />
+  <input name="firstname" required />
+  <input name="lastname" required />
+  <input name="age" type="number" required />
+  <input name="email" type="email" required />
+  <input name="phone" required />
+  <input name="address" required />
+
+  <select name="gender" required>
+    <option value="">Select</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+    <option value="other">Other</option>
+  </select>
+
+  <input name="password" type="password" required />
+
+  <button type="submit">Create Account</button>
+</form>
+
+<p>
+  Already have an account?
+  <a href="/signin.html">Sign In</a>
+</p>
